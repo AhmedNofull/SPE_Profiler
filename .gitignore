@@ -1,0 +1,14 @@
+# build outputs
+*.exe
+*.o
+/doctor_program
+/grades_program
+/example_program
+
+# editor settings
+.vscode/
+
+# scratch files from scripts/gen_scores.py
+tests/generated_scores.txt
+__pycache__/
+results/
