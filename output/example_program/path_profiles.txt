@@ -1,0 +1,52 @@
+PATH PROFILES
+=============
+Each row is one distinct call path, i.e. one chain of calls starting
+at main. Count is how many times that exact path was executed.
+Times are in microseconds, added over every execution of the path:
+  inclusive = from entering the last function to leaving it,
+              including everything it called
+  exclusive = inclusive minus time spent in the functions it called
+              (and minus the profiler's own logging time)
+
+  ID    count    incl total    incl avg    excl total   path
+  --    -----    ----------    --------    ----------   ----
+   0        1        436.70     436.700          5.60   main
+   1        1        216.40     216.400         74.50   main -> functionA
+   2        1        134.00     134.000        134.00   main -> functionA -> functionC
+   3        1        199.00     199.000         12.20   main -> functionB
+   4        1        133.90     133.900        133.90   main -> functionB -> functionC
+   5        1         39.90      39.900          0.70   main -> functionB -> functionD
+   6        1         32.50      32.500         32.50   main -> functionB -> functionD -> functionE
+
+Distinct paths: 7
+
+
+CALLING CONTEXT TREE
+====================
+Same data drawn as a tree. xN = times executed in that context.
+
+main  x1   incl 436.70 us   excl 5.60 us
+  functionA  x1   incl 216.40 us   excl 74.50 us
+    functionC  x1   incl 134.00 us   excl 134.00 us
+  functionB  x1   incl 199.00 us   excl 12.20 us
+    functionC  x1   incl 133.90 us   excl 133.90 us
+    functionD  x1   incl 39.90 us   excl 0.70 us
+      functionE  x1   incl 32.50 us   excl 32.50 us
+
+
+PER-FUNCTION SUMMARY (all paths added together, by exclusive time)
+==================================================================
+function        calls    incl total    excl total    excl avg   excl %
+functionC           2        267.90        267.90     133.950    68.1%
+functionA           1        216.40         74.50      74.500    18.9%
+functionE           1         32.50         32.50      32.500     8.3%
+functionB           1        199.00         12.20      12.200     3.1%
+main                1        436.70          5.60       5.600     1.4%
+functionD           1         39.90          0.70       0.700     0.2%
+
+Function calls      : 7
+Total profiled time : 494.10 us
+Profiler overhead   : 99.30 us (logging done by FUNC_ENTRY/FUNC_EXIT;
+                      it is inside inclusive times but has been taken
+                      out of every exclusive time)
+Warnings            : 0

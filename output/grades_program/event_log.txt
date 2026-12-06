@@ -1,0 +1,136 @@
+EVENT LOG
+=========
+One line per event, in the order they happened.
+  CALL   caller -> callee   : caller called callee
+  RETURN caller <- callee   : callee finished and returned to caller
+Time is microseconds since profiler_init(). incl = inclusive time,
+excl = exclusive time (own code only) of that single call.
+ROOT means the call came from outside instrumented code.
+
+[       18.40 us] CALL   ROOT          -> main          path 0
+[       69.70 us] CALL   main          -> read_scores   path 1
+[      281.30 us] CALL   read_scores   -> parse_line    path 2
+[      287.40 us] RETURN read_scores   <- parse_line    incl      0.00 us  excl      0.00 us
+[      292.10 us] CALL   read_scores   -> parse_line    path 2
+[      294.20 us] RETURN read_scores   <- parse_line    incl      0.00 us  excl      0.00 us
+[      297.10 us] CALL   read_scores   -> parse_line    path 2
+[      310.80 us] RETURN read_scores   <- parse_line    incl     12.20 us  excl     12.20 us
+[      315.00 us] CALL   read_scores   -> parse_line    path 2
+[      317.40 us] RETURN read_scores   <- parse_line    incl      0.70 us  excl      0.70 us
+[      321.30 us] CALL   read_scores   -> parse_line    path 2
+[      323.20 us] RETURN read_scores   <- parse_line    incl      0.50 us  excl      0.50 us
+[      326.60 us] CALL   read_scores   -> parse_line    path 2
+[      328.40 us] RETURN read_scores   <- parse_line    incl      0.40 us  excl      0.40 us
+[      331.80 us] CALL   read_scores   -> parse_line    path 2
+[      333.70 us] RETURN read_scores   <- parse_line    incl      0.40 us  excl      0.40 us
+[      336.80 us] CALL   read_scores   -> parse_line    path 2
+[      338.60 us] RETURN read_scores   <- parse_line    incl      0.30 us  excl      0.30 us
+[      341.90 us] CALL   read_scores   -> parse_line    path 2
+[      343.60 us] RETURN read_scores   <- parse_line    incl      0.30 us  excl      0.30 us
+[      346.80 us] CALL   read_scores   -> parse_line    path 2
+[      348.50 us] RETURN read_scores   <- parse_line    incl      0.30 us  excl      0.30 us
+[      351.90 us] CALL   read_scores   -> parse_line    path 2
+[      353.60 us] RETURN read_scores   <- parse_line    incl      0.30 us  excl      0.30 us
+[      356.50 us] CALL   read_scores   -> parse_line    path 2
+[      358.20 us] RETURN read_scores   <- parse_line    incl      0.30 us  excl      0.30 us
+[      361.30 us] CALL   read_scores   -> parse_line    path 2
+[      363.00 us] RETURN read_scores   <- parse_line    incl      0.40 us  excl      0.40 us
+[      366.30 us] CALL   read_scores   -> parse_line    path 2
+[      367.90 us] RETURN read_scores   <- parse_line    incl      0.40 us  excl      0.40 us
+[      370.90 us] CALL   read_scores   -> parse_line    path 2
+[      375.00 us] RETURN read_scores   <- parse_line    incl      2.70 us  excl      2.70 us
+[      378.80 us] CALL   read_scores   -> parse_line    path 2
+[      380.80 us] RETURN read_scores   <- parse_line    incl      0.50 us  excl      0.50 us
+[      383.80 us] CALL   read_scores   -> parse_line    path 2
+[      385.50 us] RETURN read_scores   <- parse_line    incl      0.40 us  excl      0.40 us
+[      434.00 us] RETURN main          <- read_scores   incl    360.50 us  excl    255.60 us
+[      437.90 us] CALL   main          -> compute_stats path 3
+[      440.60 us] CALL   compute_stats -> mean          path 4
+[      443.00 us] RETURN compute_stats <- mean          incl      0.10 us  excl      0.10 us
+[      446.60 us] CALL   compute_stats -> std_dev       path 5
+[      448.90 us] CALL   std_dev       -> mean          path 6
+[      451.00 us] RETURN std_dev       <- mean          incl      0.00 us  excl      0.00 us
+[      453.80 us] CALL   std_dev       -> my_sqrt       path 7
+[      456.10 us] RETURN std_dev       <- my_sqrt       incl      0.40 us  excl      0.40 us
+[      459.30 us] RETURN compute_stats <- std_dev       incl     10.40 us  excl      0.20 us
+[      462.70 us] CALL   compute_stats -> count_passed  path 8
+[      465.00 us] CALL   count_passed  -> letter_grade  path 9
+[      467.50 us] RETURN count_passed  <- letter_grade  incl      0.10 us  excl      0.10 us
+[      602.40 us] CALL   count_passed  -> letter_grade  path 9
+[      604.60 us] RETURN count_passed  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      607.50 us] CALL   count_passed  -> letter_grade  path 9
+[      609.30 us] RETURN count_passed  <- letter_grade  incl      0.10 us  excl      0.10 us
+[      612.60 us] CALL   count_passed  -> letter_grade  path 9
+[      614.40 us] RETURN count_passed  <- letter_grade  incl      0.10 us  excl      0.10 us
+[      617.80 us] CALL   count_passed  -> letter_grade  path 9
+[      619.40 us] RETURN count_passed  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      621.90 us] CALL   count_passed  -> letter_grade  path 9
+[      623.70 us] RETURN count_passed  <- letter_grade  incl      0.10 us  excl      0.10 us
+[      626.90 us] CALL   count_passed  -> letter_grade  path 9
+[      628.50 us] RETURN count_passed  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      631.00 us] CALL   count_passed  -> letter_grade  path 9
+[      632.40 us] RETURN count_passed  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      634.90 us] CALL   count_passed  -> letter_grade  path 9
+[      636.30 us] RETURN count_passed  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      638.70 us] CALL   count_passed  -> letter_grade  path 9
+[      640.30 us] RETURN count_passed  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      643.00 us] CALL   count_passed  -> letter_grade  path 9
+[      644.60 us] RETURN count_passed  <- letter_grade  incl      0.10 us  excl      0.10 us
+[      647.80 us] CALL   count_passed  -> letter_grade  path 9
+[      651.80 us] RETURN count_passed  <- letter_grade  incl      0.10 us  excl      0.10 us
+[      654.90 us] CALL   count_passed  -> letter_grade  path 9
+[      656.50 us] RETURN count_passed  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      658.90 us] RETURN compute_stats <- count_passed  incl    193.90 us  excl      1.00 us
+[      664.90 us] RETURN main          <- compute_stats incl    224.30 us  excl      1.90 us
+[      668.50 us] CALL   main          -> print_report  path 10
+[      671.50 us] CALL   print_report  -> letter_grade  path 11
+[      673.60 us] RETURN print_report  <- letter_grade  incl      0.10 us  excl      0.10 us
+[      677.90 us] CALL   print_report  -> letter_grade  path 11
+[      679.60 us] RETURN print_report  <- letter_grade  incl      0.10 us  excl      0.10 us
+[      683.00 us] CALL   print_report  -> letter_grade  path 11
+[      684.60 us] RETURN print_report  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      687.20 us] CALL   print_report  -> letter_grade  path 11
+[      688.70 us] RETURN print_report  <- letter_grade  incl      0.10 us  excl      0.10 us
+[      692.00 us] CALL   print_report  -> letter_grade  path 11
+[      693.60 us] RETURN print_report  <- letter_grade  incl      0.10 us  excl      0.10 us
+[      696.90 us] CALL   print_report  -> letter_grade  path 11
+[      698.40 us] RETURN print_report  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      701.20 us] CALL   print_report  -> letter_grade  path 11
+[      702.60 us] RETURN print_report  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      705.20 us] CALL   print_report  -> letter_grade  path 11
+[      706.60 us] RETURN print_report  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      709.30 us] CALL   print_report  -> letter_grade  path 11
+[      710.70 us] RETURN print_report  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      713.50 us] CALL   print_report  -> letter_grade  path 11
+[      715.10 us] RETURN print_report  <- letter_grade  incl      0.10 us  excl      0.10 us
+[      718.60 us] CALL   print_report  -> letter_grade  path 11
+[      720.10 us] RETURN print_report  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      807.20 us] CALL   print_report  -> letter_grade  path 11
+[      808.80 us] RETURN print_report  <- letter_grade  incl      0.10 us  excl      0.10 us
+[      812.20 us] CALL   print_report  -> letter_grade  path 11
+[      856.00 us] RETURN print_report  <- letter_grade  incl      0.00 us  excl      0.00 us
+[      859.00 us] RETURN main          <- print_report  incl    188.30 us  excl      7.00 us
+[      863.00 us] RETURN ROOT          <- main          incl    793.40 us  excl      0.50 us
+
+CALL RELATIONSHIP SUMMARY (which function called which)
+========================================================
+caller          callee          times
+ROOT         -> main                1
+main         -> read_scores         1
+read_scores  -> parse_line         17
+main         -> compute_stats        1
+compute_stats -> mean                1
+compute_stats -> std_dev             1
+std_dev      -> mean                1
+std_dev      -> my_sqrt             1
+compute_stats -> count_passed        1
+count_passed -> letter_grade       13
+main         -> print_report        1
+print_report -> letter_grade       13
+
+Distinct caller -> callee pairs : 12
+Function calls                  : 52
+Events written (CALL + RETURN)  : 104
+Warnings                        : 0
+Total profiled time             : 866.70 us
+  of which profiler overhead    : 560.00 us

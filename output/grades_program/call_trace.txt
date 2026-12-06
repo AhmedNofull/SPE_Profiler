@@ -1,0 +1,110 @@
+CALL TRACE
+==========
+Indented enter/exit trace of the whole run (indent = call depth).
+
+-> ENTER main()
+  -> ENTER read_scores()
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.00 us, excl 0.00 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.00 us, excl 0.00 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 12.20 us, excl 12.20 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.70 us, excl 0.70 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.50 us, excl 0.50 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.40 us, excl 0.40 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.40 us, excl 0.40 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.30 us, excl 0.30 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.30 us, excl 0.30 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.30 us, excl 0.30 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.30 us, excl 0.30 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.30 us, excl 0.30 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.40 us, excl 0.40 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.40 us, excl 0.40 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 2.70 us, excl 2.70 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.50 us, excl 0.50 us
+    -> ENTER parse_line()
+    <- EXIT  parse_line()  incl 0.40 us, excl 0.40 us
+  <- EXIT  read_scores()  incl 360.50 us, excl 255.60 us
+  -> ENTER compute_stats()
+    -> ENTER mean()
+    <- EXIT  mean()  incl 0.10 us, excl 0.10 us
+    -> ENTER std_dev()
+      -> ENTER mean()
+      <- EXIT  mean()  incl 0.00 us, excl 0.00 us
+      -> ENTER my_sqrt()
+      <- EXIT  my_sqrt()  incl 0.40 us, excl 0.40 us
+    <- EXIT  std_dev()  incl 10.40 us, excl 0.20 us
+    -> ENTER count_passed()
+      -> ENTER letter_grade()
+      <- EXIT  letter_grade()  incl 0.10 us, excl 0.10 us
+      -> ENTER letter_grade()
+      <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+      -> ENTER letter_grade()
+      <- EXIT  letter_grade()  incl 0.10 us, excl 0.10 us
+      -> ENTER letter_grade()
+      <- EXIT  letter_grade()  incl 0.10 us, excl 0.10 us
+      -> ENTER letter_grade()
+      <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+      -> ENTER letter_grade()
+      <- EXIT  letter_grade()  incl 0.10 us, excl 0.10 us
+      -> ENTER letter_grade()
+      <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+      -> ENTER letter_grade()
+      <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+      -> ENTER letter_grade()
+      <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+      -> ENTER letter_grade()
+      <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+      -> ENTER letter_grade()
+      <- EXIT  letter_grade()  incl 0.10 us, excl 0.10 us
+      -> ENTER letter_grade()
+      <- EXIT  letter_grade()  incl 0.10 us, excl 0.10 us
+      -> ENTER letter_grade()
+      <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+    <- EXIT  count_passed()  incl 193.90 us, excl 1.00 us
+  <- EXIT  compute_stats()  incl 224.30 us, excl 1.90 us
+  -> ENTER print_report()
+    -> ENTER letter_grade()
+    <- EXIT  letter_grade()  incl 0.10 us, excl 0.10 us
+    -> ENTER letter_grade()
+    <- EXIT  letter_grade()  incl 0.10 us, excl 0.10 us
+    -> ENTER letter_grade()
+    <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+    -> ENTER letter_grade()
+    <- EXIT  letter_grade()  incl 0.10 us, excl 0.10 us
+    -> ENTER letter_grade()
+    <- EXIT  letter_grade()  incl 0.10 us, excl 0.10 us
+    -> ENTER letter_grade()
+    <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+    -> ENTER letter_grade()
+    <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+    -> ENTER letter_grade()
+    <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+    -> ENTER letter_grade()
+    <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+    -> ENTER letter_grade()
+    <- EXIT  letter_grade()  incl 0.10 us, excl 0.10 us
+    -> ENTER letter_grade()
+    <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+    -> ENTER letter_grade()
+    <- EXIT  letter_grade()  incl 0.10 us, excl 0.10 us
+    -> ENTER letter_grade()
+    <- EXIT  letter_grade()  incl 0.00 us, excl 0.00 us
+  <- EXIT  print_report()  incl 188.30 us, excl 7.00 us
+<- EXIT  main()  incl 793.40 us, excl 0.50 us
+
+Function calls: 52, total profiled time: 866.70 us

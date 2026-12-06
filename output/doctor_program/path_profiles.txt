@@ -1,0 +1,55 @@
+PATH PROFILES
+=============
+Each row is one distinct call path, i.e. one chain of calls starting
+at main. Count is how many times that exact path was executed.
+Times are in microseconds, added over every execution of the path:
+  inclusive = from entering the last function to leaving it,
+              including everything it called
+  exclusive = inclusive minus time spent in the functions it called
+              (and minus the profiler's own logging time)
+
+  ID    count    incl total    incl avg    excl total   path
+  --    -----    ----------    --------    ----------   ----
+   0        1       8909.60    8909.600         68.90   main
+   1      148          8.50       0.057          8.50   main -> square
+   2       99          5.40       0.055          5.40   main -> cube
+   3       49       2682.40      54.743         79.50   main -> f1
+   4      245         14.50       0.059         14.50   main -> f1 -> square
+   5      245         14.50       0.059         14.50   main -> f1 -> cube
+   6       43       3918.10      91.119        111.50   main -> f2
+   7      215         15.10       0.070         15.10   main -> f2 -> square
+   8      430         27.50       0.064         27.50   main -> f2 -> cube
+
+Distinct paths: 9
+
+
+CALLING CONTEXT TREE
+====================
+Same data drawn as a tree. xN = times executed in that context.
+
+main  x1   incl 8909.60 us   excl 68.90 us
+  square  x148   incl 8.50 us   excl 8.50 us
+  cube  x99   incl 5.40 us   excl 5.40 us
+  f1  x49   incl 2682.40 us   excl 79.50 us
+    square  x245   incl 14.50 us   excl 14.50 us
+    cube  x245   incl 14.50 us   excl 14.50 us
+  f2  x43   incl 3918.10 us   excl 111.50 us
+    square  x215   incl 15.10 us   excl 15.10 us
+    cube  x430   incl 27.50 us   excl 27.50 us
+
+
+PER-FUNCTION SUMMARY (all paths added together, by exclusive time)
+==================================================================
+function        calls    incl total    excl total    excl avg   excl %
+f2                 43       3918.10        111.50       2.593    32.3%
+f1                 49       2682.40         79.50       1.622    23.0%
+main                1       8909.60         68.90      68.900    19.9%
+cube              774         47.40         47.40       0.061    13.7%
+square            608         38.10         38.10       0.063    11.0%
+
+Function calls      : 1475
+Total profiled time : 9027.30 us
+Profiler overhead   : 8659.00 us (logging done by FUNC_ENTRY/FUNC_EXIT;
+                      it is inside inclusive times but has been taken
+                      out of every exclusive time)
+Warnings            : 0

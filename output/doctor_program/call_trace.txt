@@ -1,0 +1,2956 @@
+CALL TRACE
+==========
+Indented enter/exit trace of the whole run (indent = call depth).
+
+-> ENTER main()
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.20 us, excl 0.20 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER cube()
+  <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.10 us, excl 0.10 us
+  -> ENTER square()
+  <- EXIT  square()  incl 0.00 us, excl 0.00 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 52.00 us, excl 8.50 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 63.80 us, excl 1.30 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 43.10 us, excl 1.40 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 59.40 us, excl 1.50 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 55.90 us, excl 1.40 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 79.40 us, excl 1.70 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 43.00 us, excl 1.60 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 84.80 us, excl 1.80 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 42.60 us, excl 1.50 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 109.50 us, excl 1.80 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 43.80 us, excl 1.60 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 85.00 us, excl 2.10 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 43.40 us, excl 1.50 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 112.10 us, excl 2.00 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 60.60 us, excl 1.50 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 80.10 us, excl 1.90 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 46.40 us, excl 1.50 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 87.90 us, excl 1.90 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 89.30 us, excl 1.50 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.20 us, excl 0.20 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 97.40 us, excl 1.80 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 46.80 us, excl 2.00 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 83.90 us, excl 1.60 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 43.40 us, excl 1.50 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 126.50 us, excl 2.00 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 40.70 us, excl 1.30 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 83.00 us, excl 1.50 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 42.40 us, excl 1.30 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 115.10 us, excl 1.70 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 43.10 us, excl 1.20 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 78.30 us, excl 1.80 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 42.40 us, excl 1.30 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 137.50 us, excl 1.80 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 43.00 us, excl 1.40 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 80.30 us, excl 1.70 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 43.40 us, excl 1.40 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 80.60 us, excl 1.20 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 56.90 us, excl 1.40 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 81.20 us, excl 1.80 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 45.20 us, excl 1.50 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 79.40 us, excl 1.70 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 59.70 us, excl 1.40 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 82.10 us, excl 1.50 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 43.50 us, excl 1.30 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 80.40 us, excl 1.70 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 44.00 us, excl 1.10 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 115.30 us, excl 1.70 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 43.00 us, excl 1.10 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 65.50 us, excl 1.90 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 60.30 us, excl 1.40 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 80.10 us, excl 1.50 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 55.60 us, excl 1.40 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 63.60 us, excl 2.00 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 55.90 us, excl 1.40 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 79.80 us, excl 1.60 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 59.90 us, excl 1.50 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 64.60 us, excl 1.30 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 59.30 us, excl 1.30 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 68.00 us, excl 1.70 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 92.80 us, excl 1.60 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 68.80 us, excl 2.20 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 72.20 us, excl 1.50 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 66.00 us, excl 1.70 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 74.70 us, excl 1.50 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 63.90 us, excl 1.50 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 57.90 us, excl 1.60 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 63.30 us, excl 1.60 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 56.70 us, excl 1.20 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 78.90 us, excl 2.20 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 75.00 us, excl 1.60 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 63.40 us, excl 1.50 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 56.00 us, excl 1.60 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 79.80 us, excl 2.10 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 58.30 us, excl 1.60 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 62.80 us, excl 1.70 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 44.30 us, excl 1.40 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 83.60 us, excl 1.70 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 43.70 us, excl 1.50 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 80.10 us, excl 2.10 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 44.00 us, excl 1.40 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.20 us, excl 0.20 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 89.10 us, excl 2.00 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 66.40 us, excl 1.40 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 82.60 us, excl 1.50 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 42.90 us, excl 1.40 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 80.70 us, excl 1.70 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 59.60 us, excl 1.40 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 211.50 us, excl 35.50 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f1()  incl 66.20 us, excl 2.10 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 154.90 us, excl 2.30 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 60.30 us, excl 1.90 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+  <- EXIT  f2()  incl 167.70 us, excl 2.80 us
+  -> ENTER f1()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f1()  incl 60.20 us, excl 2.10 us
+  -> ENTER f2()
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.00 us, excl 0.00 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+    -> ENTER square()
+    <- EXIT  square()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.10 us, excl 0.10 us
+    -> ENTER cube()
+    <- EXIT  cube()  incl 0.00 us, excl 0.00 us
+  <- EXIT  f2()  incl 119.00 us, excl 2.40 us
+<- EXIT  main()  incl 8909.60 us, excl 68.90 us
+
+Function calls: 1475, total profiled time: 9027.30 us
