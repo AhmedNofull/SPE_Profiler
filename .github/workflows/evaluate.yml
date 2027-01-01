@@ -1,0 +1,45 @@
+# Builds and runs the project on clean Windows and Linux machines.
+name: evaluate
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  evaluate:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2025, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compiler version
+        run: gcc --version
+
+      - name: Build and run (Windows)
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: build.bat nopause
+
+      - name: Build and run (Linux)
+        if: runner.os == 'Linux'
+        run: make run
+
+      - name: Performance evaluation
+        run: python scripts/evaluate.py --runs 5 --generated 90
+
+      - name: Timing table
+        run: cat results/evaluation.csv
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evaluation-${{ runner.os }}
+          path: |
+            results/evaluation.csv
+            output/

@@ -1,0 +1,17 @@
+# input file for grades_program
+# name score
+Karim 88
+Omar 74
+Youssef 91
+Ahmed 67
+Mohamed 82
+Nour 45
+Salma 79
+Hana 58
+Mostafa 95
+Laila 70
+Tarek 101
+Yara 63
+bad_line
+Ziad 49
+Mariam 86

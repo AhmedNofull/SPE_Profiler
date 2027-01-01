@@ -1,0 +1,6 @@
+program,run,total_us,overhead_us,program_us,overhead_pct,counts_match_lecture,warnings
+doctor_program,1,4250.8,4094.1,156.7,96.3,True,0
+doctor_program,2,4154.3,4001.1,153.2,96.3,True,0
+doctor_program,3,4193.3,4034.1,159.2,96.2,True,0
+doctor_program,4,4162.8,4008.6,154.2,96.3,True,0
+doctor_program,5,4157.0,4007.0,150.0,96.4,True,0

@@ -1,0 +1,41 @@
+EVENT LOG
+=========
+One line per event, in the order they happened.
+  CALL   caller -> callee   : caller called callee
+  RETURN caller <- callee   : callee finished and returned to caller
+Time is microseconds since profiler_init(). incl = inclusive time,
+excl = exclusive time (own code only) of that single call.
+ROOT means the call came from outside instrumented code.
+
+[        1.30 us] CALL   ROOT          -> main          path 0
+[       54.10 us] CALL   main          -> functionA     path 1
+[      132.90 us] CALL   functionA     -> functionC     path 2
+[      270.00 us] RETURN functionA     <- functionC     incl    134.00 us  excl    134.00 us
+[      275.00 us] RETURN main          <- functionA     incl    216.40 us  excl     74.50 us
+[      283.80 us] CALL   main          -> functionB     path 3
+[      298.60 us] CALL   functionB     -> functionC     path 4
+[      434.90 us] RETURN functionB     <- functionC     incl    133.90 us  excl    133.90 us
+[      438.90 us] CALL   functionB     -> functionD     path 5
+[      441.80 us] CALL   functionD     -> functionE     path 6
+[      476.70 us] RETURN functionD     <- functionE     incl     32.50 us  excl     32.50 us
+[      481.00 us] RETURN functionB     <- functionD     incl     39.90 us  excl      0.70 us
+[      485.80 us] RETURN main          <- functionB     incl    199.00 us  excl     12.20 us
+[      490.10 us] RETURN ROOT          <- main          incl    436.70 us  excl      5.60 us
+
+CALL RELATIONSHIP SUMMARY (which function called which)
+========================================================
+caller          callee          times
+ROOT         -> main                1
+main         -> functionA           1
+functionA    -> functionC           1
+main         -> functionB           1
+functionB    -> functionC           1
+functionB    -> functionD           1
+functionD    -> functionE           1
+
+Distinct caller -> callee pairs : 7
+Function calls                  : 7
+Events written (CALL + RETURN)  : 14
+Warnings                        : 0
+Total profiled time             : 494.10 us
+  of which profiler overhead    : 99.30 us

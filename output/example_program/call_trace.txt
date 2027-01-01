@@ -1,0 +1,20 @@
+CALL TRACE
+==========
+Indented enter/exit trace of the whole run (indent = call depth).
+
+-> ENTER main()
+  -> ENTER functionA()
+    -> ENTER functionC()
+    <- EXIT  functionC()  incl 134.00 us, excl 134.00 us
+  <- EXIT  functionA()  incl 216.40 us, excl 74.50 us
+  -> ENTER functionB()
+    -> ENTER functionC()
+    <- EXIT  functionC()  incl 133.90 us, excl 133.90 us
+    -> ENTER functionD()
+      -> ENTER functionE()
+      <- EXIT  functionE()  incl 32.50 us, excl 32.50 us
+    <- EXIT  functionD()  incl 39.90 us, excl 0.70 us
+  <- EXIT  functionB()  incl 199.00 us, excl 12.20 us
+<- EXIT  main()  incl 436.70 us, excl 5.60 us
+
+Function calls: 7, total profiled time: 494.10 us

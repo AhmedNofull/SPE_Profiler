@@ -1,0 +1,66 @@
+PATH PROFILES
+=============
+Each row is one distinct call path, i.e. one chain of calls starting
+at main. Count is how many times that exact path was executed.
+Times are in microseconds, added over every execution of the path:
+  inclusive = from entering the last function to leaving it,
+              including everything it called
+  exclusive = inclusive minus time spent in the functions it called
+              (and minus the profiler's own logging time)
+
+  ID    count    incl total    incl avg    excl total   path
+  --    -----    ----------    --------    ----------   ----
+   0        1        793.40     793.400          0.50   main
+   1        1        360.50     360.500        255.60   main -> read_scores
+   2       17         20.10       1.182         20.10   main -> read_scores -> parse_line
+   3        1        224.30     224.300          1.90   main -> compute_stats
+   4        1          0.10       0.100          0.10   main -> compute_stats -> mean
+   5        1         10.40      10.400          0.20   main -> compute_stats -> std_dev
+   6        1          0.00       0.000          0.00   main -> compute_stats -> std_dev -> mean
+   7        1          0.40       0.400          0.40   main -> compute_stats -> std_dev -> my_sqrt
+   8        1        193.90     193.900          1.00   main -> compute_stats -> count_passed
+   9       13          0.60       0.046          0.60   main -> compute_stats -> count_passed -> letter_grade
+  10        1        188.30     188.300          7.00   main -> print_report
+  11       13          0.60       0.046          0.60   main -> print_report -> letter_grade
+
+Distinct paths: 12
+
+
+CALLING CONTEXT TREE
+====================
+Same data drawn as a tree. xN = times executed in that context.
+
+main  x1   incl 793.40 us   excl 0.50 us
+  read_scores  x1   incl 360.50 us   excl 255.60 us
+    parse_line  x17   incl 20.10 us   excl 20.10 us
+  compute_stats  x1   incl 224.30 us   excl 1.90 us
+    mean  x1   incl 0.10 us   excl 0.10 us
+    std_dev  x1   incl 10.40 us   excl 0.20 us
+      mean  x1   incl 0.00 us   excl 0.00 us
+      my_sqrt  x1   incl 0.40 us   excl 0.40 us
+    count_passed  x1   incl 193.90 us   excl 1.00 us
+      letter_grade  x13   incl 0.60 us   excl 0.60 us
+  print_report  x1   incl 188.30 us   excl 7.00 us
+    letter_grade  x13   incl 0.60 us   excl 0.60 us
+
+
+PER-FUNCTION SUMMARY (all paths added together, by exclusive time)
+==================================================================
+function        calls    incl total    excl total    excl avg   excl %
+read_scores         1        360.50        255.60     255.600    88.8%
+parse_line         17         20.10         20.10       1.182     7.0%
+print_report        1        188.30          7.00       7.000     2.4%
+compute_stats        1        224.30          1.90       1.900     0.7%
+letter_grade       26          1.20          1.20       0.046     0.4%
+count_passed        1        193.90          1.00       1.000     0.3%
+main                1        793.40          0.50       0.500     0.2%
+my_sqrt             1          0.40          0.40       0.400     0.1%
+std_dev             1         10.40          0.20       0.200     0.1%
+mean                2          0.10          0.10       0.050     0.0%
+
+Function calls      : 52
+Total profiled time : 866.70 us
+Profiler overhead   : 560.00 us (logging done by FUNC_ENTRY/FUNC_EXIT;
+                      it is inside inclusive times but has been taken
+                      out of every exclusive time)
+Warnings            : 0

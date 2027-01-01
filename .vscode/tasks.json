@@ -1,0 +1,44 @@
+{
+    // Ctrl+Shift+B builds and runs all three test programs.
+    // Terminal > Run Task > "Run open test program" runs only the open file from tests/.
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build and run all tests",
+            "type": "process",
+            "command": "make",
+            "args": ["run"],
+            "windows": {
+                "command": "cmd",
+                "args": ["/c", ".\\build.bat", "nopause"]
+            },
+            "options": { "cwd": "${workspaceFolder}" },
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": []
+        },
+        {
+            "label": "Build open test program",
+            "type": "process",
+            "command": "gcc",
+            "args": [
+                "-std=c99", "-Wall", "-Wextra", "-g",
+                "-I${workspaceFolder}/src",
+                "${file}",
+                "${workspaceFolder}/src/profiler.c",
+                "-o", "${workspaceFolder}/${fileBasenameNoExtension}.exe"
+            ],
+            "options": { "cwd": "${workspaceFolder}" },
+            "group": "build",
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Run open test program",
+            "type": "process",
+            "command": "${workspaceFolder}/${fileBasenameNoExtension}.exe",
+            "args": ["${workspaceFolder}/tests/scores.txt"],
+            "options": { "cwd": "${workspaceFolder}/output/${fileBasenameNoExtension}" },
+            "dependsOn": "Build open test program",
+            "problemMatcher": []
+        }
+    ]
+}

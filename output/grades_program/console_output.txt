@@ -1,0 +1,20 @@
+[Profiler] started
+read 13 students (4 lines skipped)
+mean 72.85, std dev 15.32, passed 11 of 13
+
+name         score grade
+Karim           88     A
+Omar            74     C
+Youssef         91     A
+Ahmed           67     C
+Mohamed         82     B
+Nour            45     F
+Salma           79     B
+Hana            58     D
+Mostafa         95     A
+Laila           70     C
+Yara            63     D
+Ziad            49     F
+Mariam          86     A
+[Profiler] finished: 52 calls, 12 distinct paths, 866.70 us
+[Profiler] wrote path_profiles.txt, event_log.txt, call_trace.txt

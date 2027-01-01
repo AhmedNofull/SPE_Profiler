@@ -1,0 +1,17 @@
+{
+    // Used by the Run button of the Microsoft C/C++ extension and by F5.
+    // Open a file from tests/ first. F5 needs gdb.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run open test program",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/${fileBasenameNoExtension}.exe",
+            "args": ["${workspaceFolder}/tests/scores.txt"],
+            "cwd": "${workspaceFolder}/output/${fileBasenameNoExtension}",
+            "MIMode": "gdb",
+            "preLaunchTask": "Build open test program"
+        }
+    ]
+}

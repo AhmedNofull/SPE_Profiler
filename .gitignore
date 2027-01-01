@@ -1,0 +1,21 @@
+# build outputs
+*.exe
+*.o
+/doctor_program
+/grades_program
+/example_program
+
+# files written next to a test program when it is run from the editor
+/tests/*_program
+/tests/path_profiles.txt
+/tests/event_log.txt
+/tests/call_trace.txt
+
+# scratch files from scripts/gen_scores.py
+tests/generated_scores.txt
+tests/my_scores.txt
+/path_profiles.txt
+/event_log.txt
+/call_trace.txt
+__pycache__/
+results/

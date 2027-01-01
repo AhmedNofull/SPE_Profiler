@@ -1,0 +1,9 @@
+{
+    // Run button of the Code Runner extension: a test program needs src/ on the
+    // include path and has to be linked with src/profiler.c.
+    "code-runner.executorMap": {
+        "c": "cd $dir && gcc -std=c99 -Wall -Wextra -O2 -I../src $fileName ../src/profiler.c -o $fileNameWithoutExt && $dir$fileNameWithoutExt"
+    },
+    "C_Cpp.default.includePath": ["${workspaceFolder}/src"],
+    "C_Cpp.default.cStandard": "c99"
+}
